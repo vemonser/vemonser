@@ -10,13 +10,12 @@ Previous experience at **OnCreation** and **ShiftCode**; currently building Arab
 
 ## Core Expertise
 
-| | |
-| --- | --- |
-| **Languages** | JavaScript, TypeScript |
-| **Frameworks** | React, Next.js, Angular |
+| **Languages**    | JavaScript, TypeScript  |
+| ---------------- | ----------------------- |
+| **Frameworks**   | React, Next.js, Angular |
 | **UI & styling** | HTML, CSS, Tailwind CSS |
-| **Motion & 3D** | GSAP, Lenis, three.js |
-| **Testing** | Playwright, Vitest |
+| **Motion & 3D**  | GSAP, Lenis, three.js   |
+| **Testing**      | Playwright, Vitest      |
 
 ## Engineering Beyond Frontend
 
